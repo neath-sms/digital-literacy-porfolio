@@ -1,7 +1,7 @@
 # neath-sms
 # Hi there, I'm Monisochineath Sovan 👋
 
-🎓 Student passionate about technology, digital literacy, and artificial intelligence.
+🎓 A CADT Student passionate about technology, digital literacy, and artificial intelligence.
 
 I'm currently developing my knowledge of programming, AI, research, and digital technologies while exploring how technology can be used to solve real-world problems.
 
